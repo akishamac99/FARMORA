@@ -1,9 +1,17 @@
 flask
 langchain-community
 langchain-text-splitters
+<<<<<<< HEAD
 langchain-core
 langchain-huggingface
 langchain-chroma
 sentence-transformers
 pypdf
 langchain-ollama
+=======
+langchain-huggingface
+langchain-chroma
+langchain-ollama
+sentence-transformers
+pypdf
+>>>>>>> 5ea50aafe07616135145f8dd0e4dd5ee906f945b

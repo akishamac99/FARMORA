@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # retrieve.py
 # Farmora's RAG engine. Answers come only from the farming documents,
 # word for word.
@@ -1432,3 +1433,29 @@ if __name__ == "__main__":
             print(chunk, end="", flush=True)
 
         print()
+=======
+"""
+Terminal version of Farmora (useful for quick testing without the browser).
+
+Run:  python retrieve.py
+"""
+from rag import add_to_history, stream_answer
+
+history = []
+
+while True:
+    question = input("\nAsk your farming question (or 'quit'): ").strip()
+    if question.lower() in {"quit", "exit"}:
+        break
+    if not question:
+        continue
+
+    print("\nFarming Guide: ", end="", flush=True)
+    answer = ""
+    for piece in stream_answer(question, history):
+        answer += piece
+        print(piece, end="", flush=True)
+    print()
+
+    add_to_history(history, question, answer)
+>>>>>>> 5ea50aafe07616135145f8dd0e4dd5ee906f945b
