@@ -1,0 +1,9 @@
+flask
+langchain-community
+langchain-text-splitters
+langchain-core
+langchain-huggingface
+langchain-chroma
+sentence-transformers
+pypdf
+langchain-ollama
